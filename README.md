@@ -1,16 +1,26 @@
-## Hi there 👋
+👋 Hi there, I'm Dilip Kumar N
 
-<!--
-**dilipnagaraj-tech/dilipnagaraj-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Analyst with 3.5+ years of experience in Manual and API Testing.
+Currently transitioning into Automation Testing with hands-on projects using Selenium, Java, TestNG, and CI/CD practices.
 
-Here are some ideas to get you started:
+🚀 What I’m Working On
+Building Selenium Automation Framework (POM + TestNG + Maven)
+REST API Automation using Rest Assured
+CI/CD Integration with Jenkins & GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠 Tech Stack
+Java
+Selenium WebDriver
+TestNG
+REST Assured
+Postman
+SQL
+Maven
+Git
+Agile / Scrum
+
+📌 Career Focus
+Passionate about improving software quality through automation, scalable frameworks, and continuous integration practices.
+
+📫 Connect with me:
+LinkedIn: www.linkedin.com/in/dilipn-raj
